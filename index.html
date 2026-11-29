@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Khoirul Anam | Portofolio Pengembang Web</title>
+    <meta name="description"
+        content="Portofolio resmi Khoirul Anam - Pengembang Web lulusan D4 Rekayasa Perangkat Lunak, Politeknik Balekambang Jepara. Membangun aplikasi web modern, minimalis, dan berkinerja tinggi.">
+    <meta name="keywords"
+        content="Khoirul Anam, Web Developer, Pengembang Web, Rekayasa Perangkat Lunak, Politeknik Balekambang Jepara, Pemalang, Portofolio, Laravel, PHP, JavaScript">
+    <meta name="author" content="Khoirul Anam">
+
+    <!-- Open Graph / Meta Sosial -->
+    <meta property="og:title" content="Khoirul Anam | Portofolio Pengembang Web">
+    <meta property="og:description"
+        content="Membangun Aplikasi Web dan Solusi Digital yang modern, efisien, dan andal.">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon K.ANAM -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232563EB'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='bold' font-size='42' fill='%23FFFFFF'>KA</text></svg>">
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- File CSS Utama -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <header class="site-header" id="header">
+        <nav class="nav-container">
+            <a href="#beranda" class="logo" aria-label="Beranda Khoirul Anam">
+                <span class="logo-text">KHOIRUL ANAM</span>
+            </a>
+
+            <!-- Menu Navigasi Desktop -->
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#beranda" class="nav-link active">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#tentang-saya" class="nav-link">Tentang Saya</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#keahlian" class="nav-link">Keahlian</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#proyek" class="nav-link">Proyek</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#pengalaman" class="nav-link">Pengalaman</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#kontak" class="nav-link">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Aksi Navigasi (Tema & Hamburger) -->
+            <div class="nav-actions">
+                <!-- Tombol Pengalih Mode Terang / Gelap -->
+                <button type="button" class="theme-toggle" id="theme-toggle"
+                    aria-label="Ganti mode tampilan terang atau gelap" title="Ganti Tema">
+                    <i data-lucide="moon" class="theme-icon-moon"></i>
+                    <i data-lucide="sun" class="theme-icon-sun"></i>
+                </button>
+
+                <!-- Tombol Menu Seluler (Hamburger) -->
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Buka menu navigasi"
+                    aria-expanded="false">
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== SECTION 1: BERANDA ==================== -->
+        <section class="section hero-section" id="beranda">
+            <!-- Ornamen Latar Dekoratif -->
+            <div class="dots-pattern dots-hero-left" aria-hidden="true"></div>
+
+            <div class="container hero-container">
+                <!-- Kolom Kiri: Teks & Informasi Utama -->
+                <div class="hero-content reveal-on-scroll">
+                    <div class="hero-badge">
+                        <span class="badge-line"></span>
+                        <span class="badge-text">PORTOFOLIO</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Halo, Saya <br>
+                        <span class="hero-name">Khoirul Anam.</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Membangun Aplikasi Web dan Dukungan IT.
+                    </p>
+
+                    <p class="hero-description">
+                        Saya merupakan lulusan Rekayasa Perangkat Lunak yang memiliki ketertarikan dalam pengembangan
+                        aplikasi web, pemrograman, dan pengelolaan jaringan komputer.
+                    </p>
+
+                    <div class="hero-cta-group">
+                        <a href="#proyek" class="btn btn-primary" id="btn-hero-proyek">
+                            <span>Lihat Proyek</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="assets/cv/CV_Khoirul_Anam.pdf" class="btn btn-secondary" id="btn-unduh-cv"
+                            download="CV_Khoirul_Anam.pdf">
+                            <i data-lucide="download"></i>
+                            <span>Unduh CV</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/Khoirul75" target="_blank" rel="noopener noreferrer"
+                            class="social-icon-link" aria-label="Profil GitHub Khoirul Anam" title="GitHub">
+                            <i data-lucide="github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/khoirul-anam" target="_blank" rel="noopener noreferrer"
+                            class="social-icon-link" aria-label="Profil LinkedIn Khoirul Anam" title="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="mailto:anam.khoirul@gmail.com" class="social-icon-link"
+                            aria-label="Kirim Email ke Khoirul Anam" title="Email">
+                            <i data-lucide="mail"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Foto Profil & Elemen Dekorasi -->
+                <div class="hero-visual reveal-on-scroll">
+                    <div class="hero-image-wrapper">
+                        <!-- Bentuk Latar Belakang Biru Organik Lembut -->
+                        <div class="hero-shape-bg" aria-hidden="true"></div>
+                        <!-- Titik-titik Dekoratif Kanan -->
+                        <div class="dots-pattern dots-hero-right" aria-hidden="true"></div>
+
+                        <img src="assets/images/profile.png" alt="Foto Profil Profesional Khoirul Anam - Pengembang Web"
+                            class="hero-profile-img" width="380" height="420" loading="eager">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== SECTION 2: TENTANG SAYA ==================== -->
+        <section class="section about-section" id="tentang-saya">
+            <!-- Ornamen Dekoratif -->
+            <div class="dots-pattern dots-about-left" aria-hidden="true"></div>
+
+            <div class="container about-container">
+                <!-- Kolom Kiri: Deskripsi & Informasi Inti -->
+                <div class="about-content reveal-on-scroll">
+                    <div class="section-header-compact">
+                        <h2 class="section-title">Tentang Saya</h2>
+                    </div>
+
+                    <div class="about-paragraphs">
+                        <p>
+                            Saya merupakan lulusan Program Studi Rekayasa Perangkat Lunak, Politeknik Balekambang
+                            Jepara. Saya memiliki pengalaman di bidang pengembangan web melalui kegiatan magang di
+                            sebuah perusahaan digital marketing.
+                        </p>
+                        <p>
+                            Selama magang, saya berhasil mengembangkan sistem manajemen inventory berbasis web untuk
+                            membantu proses pengelolaan data produk dan stok barang di Warung Kaos.
+                        </p>
+                        <p>
+                            Saya senang mempelajari teknologi baru, menyelesaikan permasalahan, dan mengembangkan
+                            aplikasi yang dapat membantu meningkatkan efektivitas proses bisnis.
+                        </p>
+                    </div>
+
+                    <!-- Kartu Sorotan Informasi Pendidikan & Domisili -->
+                    <div class="about-cards-grid">
+                        <!-- Kartu Pendidikan -->
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <i data-lucide="graduation-cap"></i>
+                            </div>
+                            <div class="info-card-details">
+                                <h3 class="info-card-title">Politeknik Balekambang Jepara</h3>
+                                <p class="info-card-desc">Diploma IV – Rekayasa Perangkat Lunak</p>
+                                <span class="info-card-badge">Lulusan Baru</span>
+                            </div>
+                        </div>
+
+                        <!-- Kartu Domisili -->
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="info-card-details">
+                                <h3 class="info-card-title">Pemalang</h3>
+                                <p class="info-card-desc">Indonesia</p>
+                                <span class="info-card-badge">Domisili</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Foto Ruang Kerja / Laptop -->
+                <div class="about-visual reveal-on-scroll">
+                    <div class="about-image-wrapper">
+                        <img src="assets/images/about.jpg"
+                            alt="Ruang kerja pengembangan web dan pemrograman laptop modern" class="about-featured-img"
+                            width="560" height="340" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== SECTION 3: KEAHLIAN TEKNIS ==================== -->
+        <section class="section skills-section" id="keahlian">
+            <!-- Ornamen Dekoratif -->
+            <div class="dots-pattern dots-skills-left" aria-hidden="true"></div>
+
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <h2 class="section-title">Keahlian Teknis</h2>
+                    <p class="section-subtitle">
+                        Kombinasi teknologi, peralatan pengembangan, dan pemahaman infrastruktur yang saya terapkan
+                        dalam membangun solusi digital.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Kategori 1: Pemrograman -->
+                    <div class="skill-card reveal-on-scroll">
+                        <div class="skill-card-header">
+                            <div class="skill-icon-box">
+                                <i data-lucide="code-2"></i>
+                            </div>
+                            <h3 class="skill-category-title">Pemrograman</h3>
+                        </div>
+                        <ul class="skill-item-list">
+                            <li class="skill-tag">PHP</li>
+                            <li class="skill-tag">JAVA</li>
+                            <li class="skill-tag">JavaScript</li>
+                            <li class="skill-tag">HTML5</li>
+                            <li class="skill-tag">CSS</li>
+                        </ul>
+                    </div>
+
+                    <!-- Kategori 2: Framework -->
+                    <div class="skill-card reveal-on-scroll">
+                        <div class="skill-card-header">
+                            <div class="skill-icon-box">
+                                <i data-lucide="layers"></i>
+                            </div>
+                            <h3 class="skill-category-title">Framework</h3>
+                        </div>
+                        <ul class="skill-item-list">
+                            <li class="skill-tag">Laravel</li>
+                            <li class="skill-tag">Bootstrap</li>
+                        </ul>
+                    </div>
+
+                    <!-- Kategori 3: Database -->
+                    <div class="skill-card reveal-on-scroll">
+                        <div class="skill-card-header">
+                            <div class="skill-icon-box">
+                                <i data-lucide="database"></i>
+                            </div>
+                            <h3 class="skill-category-title">Database</h3>
+                        </div>
+                        <ul class="skill-item-list">
+                            <li class="skill-tag">MySQL</li>
+                            <li class="skill-tag">SQL (Basic Query)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Kategori 4: Alat Pengembangan -->
+                    <div class="skill-card reveal-on-scroll">
+                        <div class="skill-card-header">
+                            <div class="skill-icon-box">
+                                <i data-lucide="wrench"></i>
+                            </div>
+                            <h3 class="skill-category-title">Alat Pengembangan</h3>
+                        </div>
+                        <ul class="skill-item-list">
+                            <li class="skill-tag">Git</li>
+                            <li class="skill-tag">GitHub</li>
+                            <li class="skill-tag">Visual Studio Code</li>
+                            <li class="skill-tag">Antigravity</li>
+                            <li class="skill-tag">Android Studio</li>
+                        </ul>
+                    </div>
+
+                    <!-- Kategori 5: Jaringan dan Infrastruktur -->
+                    <div class="skill-card reveal-on-scroll">
+                        <div class="skill-card-header">
+                            <div class="skill-icon-box">
+                                <i data-lucide="server"></i>
+                            </div>
+                            <h3 class="skill-category-title">Jaringan & Infrastruktur</h3>
+                        </div>
+                        <ul class="skill-item-list">
+                            <li class="skill-tag">Installasi OS windows dan linux</li>
+                            <li class="skill-tag">Konfigurasi IP address, Router, switch, LAN, DNS</li>
+                            <li class="skill-tag">Dasar-dasar Firewall</li>
+                            <li class="skill-tag">Backup Data dan Recovery Data</li>
+                        </ul>
+                    </div>
+
+                    <!-- Kategori 6: Aplikasi Perkantoran -->
+                    <div class="skill-card reveal-on-scroll">
+                        <div class="skill-card-header">
+                            <div class="skill-icon-box">
+                                <i data-lucide="layout-grid"></i>
+                            </div>
+                            <h3 class="skill-category-title">Aplikasi Perkantoran</h3>
+                        </div>
+                        <ul class="skill-item-list">
+                            <li class="skill-tag">Microsoft Excel</li>
+                            <li class="skill-tag">Microsoft Word</li>
+                            <li class="skill-tag">Microsoft PowerPoint</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== SECTION 4: PROYEK SAYA ==================== -->
+        <section class="section projects-section" id="proyek">
+            <!-- Ornamen Dekoratif -->
+            <div class="dots-pattern dots-projects-left" aria-hidden="true"></div>
+
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <div class="section-header-top">
+                        <h2 class="section-title">Proyek Saya</h2>
+                        <p class="section-subtitle">
+                            Berikut beberapa proyek yang telah saya kerjakan selama proses pembelajaran dan pengembangan
+                            kemampuan di bidang teknologi.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Proyek 1: Sistem Manajemen Inventory Warung Kaos -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-image-box">
+                            <img src="assets/images/project-inventory.png"
+                                alt="Screenshot Sistem Manajemen Inventory Warung Kaos" class="project-img"
+                                loading="lazy">
+                            <div class="project-overlay">
+                                <button type="button" class="btn-preview-modal" data-project="inventory"
+                                    aria-label="Lihat detail Sistem Manajemen Inventory">
+                                    <i data-lucide="zoom-in"></i>
+                                    <span>Detail Lengkap</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Sistem Manajemen Inventory Warung Kaos</h3>
+                            <p class="project-description">
+                                Aplikasi manajemen inventory berbasis web yang dikembangkan untuk membantu pengelolaan
+                                data produk, stok masuk, stok keluar, serta laporan inventory secara lebih efektif dan
+                                terstruktur.
+                            </p>
+
+                            <div class="project-features-preview">
+                                <span class="feature-item"><i data-lucide="check-circle-2"></i> Dashboard Admin</span>
+                                <span class="feature-item"><i data-lucide="check-circle-2"></i> Pengelolaan Stok Masuk &
+                                    Keluar</span>
+                                <span class="feature-item"><i data-lucide="check-circle-2"></i> Laporan
+                                    Terstruktur</span>
+                            </div>
+
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Laravel</span>
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+
+                            <div class="project-footer-actions">
+                                <button type="button" class="btn-link-action btn-detail-trigger"
+                                    data-project="inventory">
+                                    <span>Lihat Proyek</span>
+                                    <i data-lucide="external-link"></i>
+                                </button>
+                                <!-- <a href="#proyek" class="btn-link-github"
+                                    title="Tautan repositori kode sumber (placeholder siap pakai)"
+                                    onclick="alert('Repositori kode sumber proyek ini tersedia secara privat.'); return false;">
+                                    <i data-lucide="github"></i>
+                                    <span>Kode Sumber</span>
+                                </a> -->
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyek 2: Website Rental PlayStation Fahmy Netgame -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-image-box">
+                            <img src="assets/images/project-2.png"
+                                alt="Screenshot Website Rental PlayStation Fahmy Netgame" class="project-img"
+                                loading="lazy">
+                            <div class="project-overlay">
+                                <button type="button" class="btn-preview-modal" data-project="dashboard"
+                                    aria-label="Lihat detail Website Rental PlayStation Fahmy Netgame">
+                                    <i data-lucide="zoom-in"></i>
+                                    <span>Detail Lengkap</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Website Rental PlayStation Fahmy Netgame</h3>
+                            <p class="project-description">
+                                Aplikasi rental PlayStation berbasis web yang dikembangkan untuk membantu pengelolaan
+                                data unit rental, durasi sewa, transaksi harian di Fahmy Netgame secara lebih efektif
+                                dan terstruktur.
+                            </p>
+
+                            <div class="project-features-preview">
+                                <span class="feature-item"><i data-lucide="check-circle-2"></i> Dashboard Admin &
+                                    Billing</span>
+                                <span class="feature-item"><i data-lucide="check-circle-2"></i> Pengelolaan Unit &
+                                    Durasi Sewa</span>
+                                <span class="feature-item"><i data-lucide="check-circle-2"></i> Laporan Transaksi
+                                    Terstruktur</span>
+                            </div>
+
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Laravel</span>
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">Bootstrap</span>
+                            </div>
+
+                            <div class="project-footer-actions">
+                                <button type="button" class="btn-link-action btn-detail-trigger"
+                                    data-project="dashboard">
+                                    <span>Lihat Proyek</span>
+                                    <i data-lucide="external-link"></i>
+                                </button>
+                                <!-- <a href="#proyek" class="btn-link-github"
+                                    title="Tautan repositori kode sumber (placeholder)"
+                                    onclick="alert('Repositori kode sumber proyek ini dalam tahap kurasi arsip.'); return false;">
+                                    <i data-lucide="github"></i>
+                                    <span>Kode Sumber</span>
+                                </a> -->
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyek 3: Aplikasi Pencatatan Keuangan Pribadi -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-image-box project-portrait-box">
+                            <div class="project-portrait-backdrop"
+                                style="background-image: url('assets/images/project-3.png');" aria-hidden="true"></div>
+                            <div class="project-phone-mockup">
+                                <img src="assets/images/project-3.png"
+                                    alt="Screenshot Aplikasi Pencatatan Keuangan Android"
+                                    class="project-img project-img-portrait" loading="lazy">
+                            </div>
+                            <div class="project-overlay">
+                                <button type="button" class="btn-preview-modal" data-project="portal"
+                                    aria-label="Lihat detail Aplikasi Pencatatan Keuangan Pribadi">
+                                    <i data-lucide="zoom-in"></i>
+                                    <span>Detail Lengkap</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Aplikasi Pencatatan Keuangan Pribadi</h3>
+                            <p class="project-description">
+                                Aplikasi pencatatan keuangan berbasis mobile Android yang dikembangkan untuk membantu
+                                pengelolaan transaksi pemasukan, pengeluaran harian, serta rekapitulasi anggaran secara
+                                lebih efektif dan terstruktur.
+                            </p>
+
+                            <div class="project-features-preview">
+                                <span class="feature-item"><i data-lucide="check-circle-2"></i> Pencatatan Pemasukan &
+                                    Pengeluaran</span>
+                                <span class="feature-item"><i data-lucide="check-circle-2"></i> Manajemen Kategori
+                                    Anggaran</span>
+                                <span class="feature-item"><i data-lucide="check-circle-2"></i> Laporan & Grafik
+                                    Finansial</span>
+                            </div>
+
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">Android Studio</span>
+                                <span class="tech-tag">SQLite</span>
+                                <span class="tech-tag">XML</span>
+                            </div>
+
+                            <div class="project-footer-actions">
+                                <button type="button" class="btn-link-action btn-detail-trigger" data-project="portal">
+                                    <span>Lihat Proyek</span>
+                                    <i data-lucide="external-link"></i>
+                                </button>
+                                <!-- <a href="#proyek" class="btn-link-github"
+                                    title="Tautan repositori kode sumber (placeholder)"
+                                    onclick="alert('Repositori kode sumber proyek ini dalam tahap kurasi arsip.'); return false;">
+                                    <i data-lucide="github"></i>
+                                    <span>Kode Sumber</span>
+                                </a> -->
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== SECTION 5: PENGALAMAN & SERTIFIKAT ==================== -->
+        <section class="section experience-section" id="pengalaman">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <h2 class="section-title">Pengalaman</h2>
+                    <p class="section-subtitle">
+                        Perjalanan kerja magang dan pencapaian sertifikasi dalam bidang teknologi informasi.
+                    </p>
+                </div>
+
+                <div class="experience-layout">
+                    <!-- Kolom Kiri: Garis Waktu Pengalaman Kerja / Magang -->
+                    <div class="experience-timeline-col reveal-on-scroll">
+                        <h3 class="exp-subheading">
+                            <i data-lucide="briefcase"></i>
+                            <span>Riwayat Magang & Proyek</span>
+                        </h3>
+
+                        <div class="timeline">
+                            <!-- Item Garis Waktu 1: Magang Web Developer -->
+                            <div class="timeline-item">
+                                <div class="timeline-marker">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-line"></div>
+                                </div>
+
+                                <div class="timeline-content">
+                                    <div class="timeline-header">
+                                        <div>
+                                            <h4 class="timeline-role">Web Developer Intern / Magang Web Developer</h4>
+                                            <p class="timeline-company">CV Studio Web – Pemalang</p>
+                                        </div>
+                                        <span class="timeline-period"> Aug 2025 – Dec 2025</span>
+                                    </div>
+
+                                    <ul class="timeline-tasks">
+                                        <li>Membangun sistem manajemen inventory berbasis web untuk Warung Kaos
+                                            menggunakan laravel.
+                                        </li>
+                                        <li>Mengembangkan fitur pengelolaan produk dan stok barang secara terpusat.</li>
+                                        <li>Berpartisipasi aktif dalam kegiatan divisi Digital Marketing.</li>
+                                        <li>Membuat konten promosi Instagram dan artikel informatif untuk kebutuhan
+                                            perusahaan.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kolom Kanan: Sertifikasi -->
+                    <div class="certifications-col reveal-on-scroll">
+                        <h3 class="exp-subheading">
+                            <i data-lucide="award"></i>
+                            <span>Sertifikasi Keahlian</span>
+                        </h3>
+
+                        <div class="certifications-list">
+                            <!-- Kartu Sertifikat 1 -->
+                            <div class="cert-card">
+                                <div class="cert-icon-box">
+                                    <i data-lucide="award"></i>
+                                </div>
+                                <div class="cert-info">
+                                    <h4 class="cert-title">Pelatihan Advance Microsoft Office</h4>
+                                    <p class="cert-desc">Microsoft Excel, Microsoft Word, dan Microsoft PowerPoint untuk
+                                        produktivitas kerja dan pengolahan data terstruktur.</p>
+                                    <span class="cert-badge">Tersertifikasi Resmi</span>
+                                </div>
+                            </div>
+
+                            <!-- Kartu Sertifikat 2 -->
+                            <div class="cert-card">
+                                <div class="cert-icon-box">
+                                    <i data-lucide="badge-check"></i>
+                                </div>
+                                <div class="cert-info">
+                                    <h4 class="cert-title">Sertifikat Magang Web Developer</h4>
+                                    <p class="cert-desc">Studio Web – Bukti dedikasi, kontribusi, dan penyelesaian
+                                        proyek sistem manajemen inventory selama periode magang.</p>
+                                    <span class="cert-badge">Sertifikat Selesai</span>
+                                </div>
+                            </div>
+
+                            <!-- Kartu Sertifikat 3: English Conversation -->
+                            <div class="cert-card">
+                                <div class="cert-icon-box">
+                                    <i data-lucide="languages"></i>
+                                </div>
+                                <div class="cert-info">
+                                    <h4 class="cert-title">Sertifikasi English Conversation</h4>
+                                    <p class="cert-desc">Kemampuan komunikasi bahasa Inggris aktif untuk kebutuhan
+                                        profesional, kolaborasi tim kerja, dan pemahaman dokumentasi teknis global.</p>
+                                    <span class="cert-badge">Tersertifikasi Resmi</span>
+                                </div>
+                            </div>
+
+                            <!-- Kartu Sertifikat 4: Digital Marketing -->
+                            <div class="cert-card">
+                                <div class="cert-icon-box">
+                                    <i data-lucide="trending-up"></i>
+                                </div>
+                                <div class="cert-info">
+                                    <h4 class="cert-title">Sertifikasi Digital Marketing</h4>
+                                    <p class="cert-desc">Strategi pemasaran digital, manajemen konten media sosial
+                                        Instagram, copywriting artikel promosi, dan analisis jangkauan audiens.</p>
+                                    <span class="cert-badge">Tersertifikasi Resmi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== SECTION 6: KONTAK ==================== -->
+        <section class="section contact-section" id="kontak">
+            <!-- Ornamen Dekoratif Sudut Bawah -->
+            <div class="dots-pattern dots-contact-left" aria-hidden="true"></div>
+
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <h2 class="section-title">Mari Terhubung</h2>
+                    <p class="section-subtitle">
+                        Silakan hubungi saya untuk peluang kerja sama, informasi pekerjaan, atau sekadar berdiskusi
+                        mengenai pengembangan teknologi.
+                    </p>
+                </div>
+
+                <div class="contact-layout">
+                    <!-- Kolom Kiri: Informasi Kontak Langsung -->
+                    <div class="contact-info-col reveal-on-scroll">
+                        <div class="contact-info-card">
+                            <div class="contact-item">
+                                <div class="contact-icon-wrapper">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="contact-text-group">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:khoirul300@gmail.com"
+                                        class="contact-value-link">khoirul300@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon-wrapper">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div class="contact-text-group">
+                                    <span class="contact-label">WhatsApp</span>
+                                    <a href="https://wa.me/6285713306112" target="_blank" rel="noopener noreferrer"
+                                        class="contact-value-link">+62 857 1330 6112</a>
+                                </div>
+                            </div>
+
+                            <!-- <div class="contact-item">
+                                <div class="contact-icon-wrapper">
+                                    <i data-lucide="linkedin"></i>
+                                </div>
+                                <div class="contact-text-group">
+                                    <span class="contact-label">LinkedIn</span>
+                                    <a href="https://linkedin.com/in/khoirul-anam" target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="contact-value-link">linkedin.com/in/khoirul-anam</a>
+                                </div>
+                            </div> -->
+
+                            <div class="contact-item">
+                                <div class="contact-icon-wrapper">
+                                    <i data-lucide="github"></i>
+                                </div>
+                                <div class="contact-text-group">
+                                    <span class="contact-label">GitHub</span>
+                                    <a href="https://github.com/Khoirul75" target="_blank" rel="noopener noreferrer"
+                                        class="contact-value-link">github.com/Khoirul75</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon-wrapper">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="contact-text-group">
+                                    <span class="contact-label">Lokasi</span>
+                                    <span class="contact-value-text">Pemalang, Jawa Tengah, Indonesia</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kolom Kanan: Formulir Kontak -->
+                    <div class="contact-form-col reveal-on-scroll">
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <!-- Alert Status Pesan -->
+                            <div id="form-alert" class="form-alert" role="alert" style="display: none;"></div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-name" class="form-label">Nama Lengkap <span
+                                            class="required">*</span></label>
+                                    <input type="text" id="contact-name" name="name" class="form-input"
+                                        placeholder="Masukkan nama lengkap Anda" required>
+                                    <span class="error-feedback" id="name-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contact-email" class="form-label">Alamat Email <span
+                                            class="required">*</span></label>
+                                    <input type="email" id="contact-email" name="email" class="form-input"
+                                        placeholder="contoh: nama@email.com" required>
+                                    <span class="error-feedback" id="email-error"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-subject" class="form-label">Subjek <span
+                                        class="required">*</span></label>
+                                <input type="text" id="contact-subject" name="subject" class="form-input"
+                                    placeholder="Tujuan pesan atau perihal kerja sama" required>
+                                <span class="error-feedback" id="subject-error"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-message" class="form-label">Pesan <span
+                                        class="required">*</span></label>
+                                <textarea id="contact-message" name="message" class="form-textarea" rows="5"
+                                    placeholder="Tuliskan pesan Anda secara jelas di sini..." required></textarea>
+                                <span class="error-feedback" id="message-error"></span>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary btn-submit" id="btn-submit">
+                                    <span>Kirim Pesan</span>
+                                    <i data-lucide="send"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#beranda" class="logo">
+                        <span class="logo-text">KHOIRUL ANAM</span>
+                    </a>
+                    <p class="footer-brand-desc">
+                        Pengembang Web berdedikasi dalam menciptakan aplikasi web yang bersih, berkinerja tinggi, dan
+                        fungsional.
+                    </p>
+                </div>
+
+                <nav class="footer-nav" aria-label="Navigasi Footer">
+                    <h4 class="footer-heading">Navigasi</h4>
+                    <ul class="footer-links">
+                        <li><a href="#beranda">Beranda</a></li>
+                        <li><a href="#tentang-saya">Tentang Saya</a></li>
+                        <li><a href="#keahlian">Keahlian</a></li>
+                        <li><a href="#proyek">Proyek</a></li>
+                        <li><a href="#pengalaman">Pengalaman</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-socials-col">
+                    <h4 class="footer-heading">Terhubung</h4>
+                    <div class="footer-social-icons">
+                        <a href="https://github.com/khoirul-anam" target="_blank" rel="noopener noreferrer"
+                            class="footer-social-btn" aria-label="GitHub" title="GitHub">
+                            <i data-lucide="github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/khoirul-anam" target="_blank" rel="noopener noreferrer"
+                            class="footer-social-btn" aria-label="LinkedIn" title="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="mailto:anam.khoirul@gmail.com" class="footer-social-btn" aria-label="Email"
+                            title="Email">
+                            <i data-lucide="mail"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright-text">
+                    &copy; 2026 Khoirul Anam.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ==================== TOMBOL KEMBALI KE ATAS ==================== -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Kembali ke atas halaman"
+        title="Kembali ke Atas">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+
+    <!-- ==================== MODAL DETAIL PROYEK ==================== -->
+    <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button type="button" class="modal-close-btn" id="modal-close" aria-label="Tutup jendela rincian proyek">
+                <i data-lucide="x"></i>
+            </button>
+
+            <div class="modal-body" id="modal-body-content">
+                <!-- Konten dinamis disuntikkan oleh JavaScript -->
+            </div>
+        </div>
+    </div>
+
+
+    <!-- File Skrip Utama -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
